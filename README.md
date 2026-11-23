@@ -45,8 +45,12 @@ This applies to the older images too (see **Older images** below). Emails sent b
 | `ms-afghanistan-cricket-board-colour.jpg` | Milestone card: Afghanistan and India captains with the trophy | 256×171 |
 | `ms-indian-navy-colour.jpg` | Milestone card: Indian Navy officers after the be10X AI training | 256×171 |
 | `ms-coca-cola-colour.jpg` | Milestone card: be10X team at the Coca-Cola AI session | 256×171 |
+| `ms-rotary-colour.jpg` | Milestone card: AI Masterclass with Rotary Ahmedabad | 256×171 |
+| `ms-assam-colour.jpg` | Milestone card: ₹10 lakh for Assam flood relief | 256×171 |
+| `ms-bihar-colour.jpg` | Milestone card: ₹10 lakh for Bihar flood relief | 256×171 |
+| `ms-stage-colour.jpg` | Milestone card: Boman Irani, Ashneer Grover & Imtiaz Ali on our stage | 256×171 |
 
-That's 14 files: 1 logo, 2 founder photos, 5 icons, 6 milestone photos.
+That's 18 files: 1 logo, 2 founder photos, 5 icons, 10 milestone photos.
 
 ## Older images
 
